@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+
+.min-h-screen{
+    min-height: 100vh;
+}
+
+.mx-auto{
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.container{
+    max-width: 80vw;
+}
+
+.flex{
+    display:flex;
+}
+
+.direction{
+    flex-direction: column;
+}
+
+.item-center{
+    align-items: center;
+}
+
+.justify-between{
+    justify-content: space-between;
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.navbar{
+    display: flex;
+    height: 67px;
+    font-family: "Ubuntu", sans-serif;
+}
+
+.navbar li{
+    list-style: none;
+    margin: 0 12px;
+
+}
+
+.font-bold{
+    font-weight: bolder;
+}
+
+.font-size{
+    font-size: 1.5rem;
+}
+
+.text-blue{
+    color: goldenrod ;
+}
+
+.top-left{
+    width: 50%;
+    height: 50vh;
+    
+
+}
+
+.top-right{
+    width: 50%;
+
+}
+
+.btn{
+    border-radius: 15px;
+    padding: 7px 12px;
+    color: white;
+    cursor: pointer;
+    background-color: goldenrod;
+    border: 2px solid white;
+    
+}
+
+.overflow{
+    overflow: hidden;
+}
+
+.font{
+    font-family:"Ubuntu", sans-serif ;
+}
+
+.px{
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.section1{
+    height: 50vh;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.section2 p{
+    text-align: center;
+}
+
+.section2 h1{
+    color: rgb(175, 146, 71);
+}
+
+.section2{
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.box{
+    margin: 12px 30px ;
+    min-width: 20vw;
+}
+
+.box-border{
+    border: 2px solid  rgb(175, 146, 71);
+    border-radius: 10px;
+    padding: 12px 22px ;
+    width: 250px;
+    height: 260px;
+}
+
+.section2 ul li{
+    list-style: none;
+}
+
+.btn-position{
+    margin-top: 10px;
+}
+
+.box ul li{
+    margin: 12px 2px;
+    padding-left: 45px;
+}
+
+h3{
+   text-align: center;
+}
+
+.section3{
+    padding-left:50px ;
+    padding-right: 50px;
+    
+}
+.section3 img{
+    height: 300px;
+    width: 300px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.section3 h3{
+    text-align: left;
+}
+
+.section3 h1{
+    color: rgb(175, 146, 71);
+}
+
+.section3 p{
+    text-align: left;
+
+}
+
+.photos{
+    margin: 12px 40px;
+}
+
+.section1 h1{
+    color: rgb(175, 146, 71);
+}
+footer{
+    height:30px;
+    text-align: center;
+    background-color: goldenrod;
+}
